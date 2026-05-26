@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e3bc1a59-919b-4e0c-9e55-e39531027801" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/RevatureNotes.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/weekOne/DayFive.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/weekOne/DayFive.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MichiganKnight"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MichiganKnight/RevatureNotes.git",
+    "accountId": "e03d3301-2e55-4132-ad34-292d19f827d0"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -79,7 +90,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779814049400</updated>
-      <workItem from="1779814052541" duration="3714000" />
+      <workItem from="1779814052541" duration="4379000" />
     </task>
     <servers />
   </component>

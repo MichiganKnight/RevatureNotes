@@ -1,7 +1,5 @@
 package main.java.weekOne;
 
-import java.util.Arrays;
-
 public class DayFour {
     public static void getNotes() {
         System.out.println("Arrays");
