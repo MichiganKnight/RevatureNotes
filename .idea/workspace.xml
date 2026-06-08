@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e3bc1a59-919b-4e0c-9e55-e39531027801" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/RevatureNotes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/RevatureNotes.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,7 +13,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="9" />
+    <option name="cachedIndexableFilesCount" value="7" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -78,11 +78,14 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2689655",
     "settings.editor.selected.configurable": "preferences.fileTypes",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.Run Week One Tests">
+  <component name="RunManager" selected="Application.Run App">
     <configuration name="Run App" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="main.java.Main" />
       <module name="RevatureNotes" />
@@ -113,7 +116,9 @@
       <option name="presentableId" value="Default" />
       <updated>1779814049400</updated>
       <workItem from="1779814052541" duration="5152000" />
-      <workItem from="1779900427067" duration="6941000" />
+      <workItem from="1779900427067" duration="7101000" />
+      <workItem from="1780938352455" duration="27000" />
+      <workItem from="1780938423642" duration="2361000" />
     </task>
     <servers />
   </component>

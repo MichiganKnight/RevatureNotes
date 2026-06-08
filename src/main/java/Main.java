@@ -46,6 +46,12 @@ public class Main {
                 WeekTwo.getWeekTwoNotes();
 
                 break;
+            case 3:
+                System.out.println("Week 3 Notes:");
+                printLineBreak();
+                WeekThree.getWeekThreeNotes();
+
+                break;
             default:
                 break;
         }
